@@ -1,8 +1,8 @@
-const CACHE_NAME = 'wude-pwa-v1';
+const CACHE_NAME = 'wude-pwa-v2';
 const APP_SHELL = [
     '/',
     '/index.html',
-    '/style.css?v=20261202-05',
+    '/style.css?v=20261202-08',
     '/config.js?v=20261202-01',
     '/app.js?v=20261202-07',
     '/manifest.json',

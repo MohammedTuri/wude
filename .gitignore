@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+.DS_Store
+*.jks
+*.keystore
+wude-backend/public/uploads/
+wude-mobile/android/.gradle/
+wude-mobile/android/app/build/
+wude-mobile/android/build/
