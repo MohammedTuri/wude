@@ -1,0 +1,8 @@
+{
+  "appId": "com.wude.matchmaking",
+  "appName": "Wude",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

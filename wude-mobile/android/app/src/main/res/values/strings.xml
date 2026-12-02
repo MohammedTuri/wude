@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Wude</string>
+    <string name="title_activity_main">Wude</string>
+    <string name="package_name">com.wude.matchmaking</string>
+    <string name="custom_url_scheme">com.wude.matchmaking</string>
+</resources>
